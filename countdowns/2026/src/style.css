@@ -260,7 +260,8 @@ body
 .inside-image
 {
 	z-index: 1;
-	max-width: 60%;
+	width: 75%;
+	max-width: 75%;
 	height: auto;
 	left: 50%;
 	transform: translate(-50%, 0%) scale(0);

@@ -23,7 +23,7 @@ document.addEventListener('click', (event) => {
 	}
 });
 
-const HANUKKAH_START = new Date(2026, 11, 4); // months are 0-indexed: 11 = December
+const HANUKKAH_START = new Date(2026, 11, 5); // months are 0-indexed: 11 = December
 const TOTAL_NIGHTS = 8;
 const STORAGE_PREFIX = 'echoHannukah2026-night-';
 const dailyImage = (day) => `./media/echos/${day}.jpg`;
